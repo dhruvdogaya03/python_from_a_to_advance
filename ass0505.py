@@ -1,0 +1,87 @@
+#1
+""" 1. Smart Shopping Mall Discount System
+A shopping mall offers discounts based on customer type and purchase amount.
+If the customer is premium, they get 20% discount when the amount is more than 5000, otherwise 10%.
+If the customer is regular, they get 10% discount when the amount is more than 3000, otherwise 5%.
+Write a program to calculate the final payable amount using inline if only. """
+#solution1
+""" n=int(input("Enter the Amount :"))
+customertype=input("Enter the customertype :").lower()
+if customertype=="premium":
+    print("Total Amount",(n-(20/100)*n) if  n>=5000 else "Total Amount",(n-(10/100)*n) if n<5000 else "")
+elif customertype=="regular":
+    print("Total Amount",(n-(10/100)*n) if  n>=3000 else "Total Amount",(n-(5/100)*n) if n<3000 else"") """
+
+""" n=int(input("Enter the Number"))
+cus=input("Enter the state of customer")
+tweper5=(20/100)*5000
+tenper5=(10/100)*5000
+tener3=(10/100)*3000
+fiveper3=(5/100)*3000
+pr="Total payment =", n-((20/100)*n) if cus=="premium" and n>=5000 else "The amount is " tweper  if n<=5000 "The Amount is ",n-((5/100)*n) else "The Amount is " tenper)
+
+ """
+#2
+""" 2. University Result Processing System
+A university wants to automatically assign grades based on marks.
+Marks ≥90 → A+
+Marks ≥75 → A
+Marks ≥60 → B
+Marks ≥50 → C
+Below 50 → Fail
+Write a program using a single nested inline if expression to display the grade. """
+#solution2
+""" n=int(input("Enter the Marks=="))
+print("A+" if n>=90 else "A" if 89>n>=75 else "B" if 75>n>=60 else "C" if 60>n>50 else "Fail") """
+
+#3
+""" 3. Employee Bonus Distribution System
+A company provides bonuses based on years of experience.
+Experience >10 years → 30% bonus
+Experience >5 years → 20% bonus
+Otherwise → 10% bonus
+Write a program to calculate the total salary after adding bonus using inline if. """
+#solution3
+""" n=int(input("Enter the Salary=="))
+exp=int(input("Enter the Experince = "))
+pr=(n+(30/100)*n) if exp>10 else (n+(20/100)*n) if exp>5 else (n+(10/100)*n) 
+print("SAlary =",pr) """
+
+#4
+""" 4.Electricity Billing System
+An electricity board calculates bills based on units consumed:
+Up to 100 units → ₹5 per unit
+101–300 units → ₹7 per unit
+Above 300 units → ₹10 per unit
+Write a program to compute total bill using inline if. """
+#solution4
+""" units=int(input("Enter the units =" ))
+print("Amount = ",units*5 if units<=100 else (units-100)*7+100*5 if 101<units<300 else (units-300)*10+100*5+200*7 if units>300 else"") """
+
+#5
+""" 5.
+Calendar System – Leap Year Checker
+A digital calendar system needs to check whether a year is a leap year.
+A year is a leap year if:
+
+It is divisible by 400, OR
+It is divisible by 4 but not by 100
+Write a program using inline if to display whether the year is a leap year or not. """
+#solution5 
+""" year=int(input("Enter the Year"))
+print("leap" if year%4==0 & (year%400 & year%100)  else "Not Leapp") """
+
+#6
+""" 6.
+Data Validation System – Character Identifier
+A system needs to validate user input characters.
+If the input is:
+Alphabet → display "Alphabet"
+Digit → display "Digit"
+Otherwise → display "Special Character"
+Write a program using inline if to classify the character. """
+#soolution6
+inp=input("Enter the input==")
+Alphabe="abcdefghijklmnopqristuvwxyz"
+digit="0123456789"
+print("Alphabet" if inp in Alphabe else "digit" if inp in digit else "other character" )
